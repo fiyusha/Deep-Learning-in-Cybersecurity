@@ -10,9 +10,8 @@ Team: Ayanat Shaidakhova (Parts A, B, D2), Ramina Bekina (Parts C, D1, D3). Cour
 | `partB/` | Logistic Regression, HistGradientBoosting, ablation | Ayanat |
 | `partC/` | PyTorch MLP | Ramina |
 | `partD/` | D2 shift table, D1 table, D3 error analysis | Ayanat / Ramina |
-| `timing/` | final CPU timing of all three models (`timing_cpu.py`) | Ayanat |
+| `timing/` | final CPU timing of all three models (`timing_cpu.py`) | Ayanat / Ramina |
 
-(Part C and the D2 notebook are to be added by the authors as exported from Kaggle.)
 
 ## How it runs
 All notebooks run on Kaggle. Part A writes the preprocessed splits to a private Kaggle Dataset (`dlc-a1-data`); the other notebooks read it.
