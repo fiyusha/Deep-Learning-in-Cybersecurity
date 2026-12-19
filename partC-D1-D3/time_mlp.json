@@ -1,0 +1,29 @@
+{
+  "per_seed": {
+    "42": {
+      "train_time_s": 37.985442464000016,
+      "infer_ms_per_1000": 2.780548000004046,
+      "best_epoch": 12,
+      "n_params": 148737
+    },
+    "1024": {
+      "train_time_s": 33.99484542699997,
+      "infer_ms_per_1000": 2.6268370000082086,
+      "best_epoch": 10,
+      "n_params": 148737
+    },
+    "2026": {
+      "train_time_s": 31.757158173999983,
+      "infer_ms_per_1000": 2.57490649997294,
+      "best_epoch": 9,
+      "n_params": 148737
+    }
+  },
+  "train_time_s_mean": 34.579148688333326,
+  "infer_ms_per_1000_mean": 2.660763833328398,
+  "n_params": 148737,
+  "best_lr": 0.001,
+  "best_weight_decay": 0.0001,
+  "device_train": "cuda",
+  "infer_device": "cpu"
+}
